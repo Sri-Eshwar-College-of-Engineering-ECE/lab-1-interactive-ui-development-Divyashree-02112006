@@ -1,0 +1,126 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+
+header{
+background:#d82f2f;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+nav{
+margin-top:10px;
+}
+
+nav button{
+margin:5px;
+padding:10px 20px;
+border:none;
+background:white;
+color:#d82f2f;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+nav button:hover{
+background:#e6e6e6;
+transform:scale(1.05);
+}
+
+
+main{
+flex:1;
+}
+
+#homeSection{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:80vh;
+text-align:center;
+
+background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)),
+url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+color:white;
+}
+
+#homeSection h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+#homeSection p{
+font-size:18px;
+}
+
+#container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+
+.card h3{
+margin:5px 0;
+font-size:18px;
+}
+
+.card p{
+font-size:14px;
+color:#555;
+}
+
+
+#aboutSection{
+margin-top:auto;
+text-align:center;
+padding:15px;
+background:#333;
+color:white;
+}
+
+
+#aboutSection, #container{
+display:none;
+}
